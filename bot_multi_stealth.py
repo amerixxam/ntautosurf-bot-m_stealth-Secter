@@ -19,33 +19,33 @@ HEADLESS = True
 
 ACCOUNTS = [
     {
-        "email": "",
-        "password": "",
+        "email": "linorigardini@yahoo.com",
+        "password": "TK65TR45sa!!",
         "proxy": ""
     },
     {
-        "email": "",
-        "password": "",
+        "email": "veronikamicani@gmail.com",
+        "password": "9514TAmane!!",
         "proxy": ""
     },
     {
-        "email": "",
-        "password": "",
+        "email": "pierluigiminestroni@gmail.com",
+        "password": "UY6591hg!!pame",
         "proxy": ""
     },
     {
-        "email": "",
-        "password": "",
+        "email": "riamondoviscontipesaro@gmail.com",
+        "password": "!!vanTE45$!",
         "proxy": ""
     },
     {
-        "email": "",
-        "password": "",
+        "email": "verincavecchini@yahoo.com",
+        "password": "LGHT54$!dava",
         "proxy": ""
     },
     {
-        "email": "",
-        "password": "",
+        "email": "mirkovicini1976@gmail.com",
+        "password": "HJ91daza!!",
         "proxy": ""
     }
 ]
