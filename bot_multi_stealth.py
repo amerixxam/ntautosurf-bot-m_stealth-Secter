@@ -19,34 +19,34 @@ HEADLESS = True
 
 ACCOUNTS = [
     {
-        "email": "serenamilani74@gmail.com",
-        "password": "4591##Pane",
-        "proxy": "rl2db4lgj94f:nufz8681q75em8r@45.3.35.16:3129"
+        "email": "",
+        "password": "",
+        "proxy": ""
     },
     {
-        "email": "vincenzogrulli@yahoo.com",
-        "password": "dave45!!MU",
-        "proxy": "5g64mlwrgh43:9ha8pr74z9kwi44@216.26.227.234:3129"
+        "email": "",
+        "password": "",
+        "proxy": ""
     },
     {
-        "email": "marziadelbello@tiscali.it",
-        "password": "PA45$!!#na",
-        "proxy": "5g64mlwrgh43:9ha8pr74z9kwi44@216.26.246.164:3129"
+        "email": "",
+        "password": "",
+        "proxy": ""
     },
     {
-        "email": "paolovecchi_62@gmail.com",
-        "password": "UT56$!dama",
-        "proxy": "5g64mlwrgh43:9ha8pr74z9kwi44@45.3.47.224:3129"
+        "email": "",
+        "password": "",
+        "proxy": ""
     },
     {
-        "email": "veronicasibrni@libero.it",
-        "password": "HJGF52!!dama",
-        "proxy": "5g64mlwrgh43:9ha8pr74z9kwi44@217.181.91.224:3129"
+        "email": "",
+        "password": "",
+        "proxy": ""
     },
     {
-        "email": "nanniserena@virgilio.it",
-        "password": "PETR$!45vu",
-        "proxy": "5g64mlwrgh43:9ha8pr74z9kwi44@65.111.1.54:3129"
+        "email": "",
+        "password": "",
+        "proxy": ""
     }
 ]
 
