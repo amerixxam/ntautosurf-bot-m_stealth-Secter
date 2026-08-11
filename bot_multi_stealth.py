@@ -21,32 +21,32 @@ ACCOUNTS = [
     {
         "email": "linorigardini@yahoo.com",
         "password": "TK65TR45sa!!",
-        "proxy": ""
+        "proxy": "his6vgnisa5j:apchcys5dmsf51h@104.167.19.186:3129"
     },
     {
         "email": "veronikamicani@gmail.com",
         "password": "9514TAmane!!",
-        "proxy": ""
+        "proxy": "his6vgnisa5j:apchcys5dmsf51h@216.26.238.229:3129"
     },
     {
         "email": "pierluigiminestroni@gmail.com",
         "password": "UY6591hg!!pame",
-        "proxy": ""
+        "proxy": "his6vgnisa5j:apchcys5dmsf51h@65.111.31.9:3129"
     },
     {
         "email": "riamondoviscontipesaro@gmail.com",
         "password": "!!vanTE45$!",
-        "proxy": ""
+        "proxy": "his6vgnisa5j:apchcys5dmsf51h@65.111.8.88:3129"
     },
     {
         "email": "verincavecchini@yahoo.com",
         "password": "LGHT54$!dava",
-        "proxy": ""
+        "proxy": "his6vgnisa5j:apchcys5dmsf51h@209.50.165.218:3129"
     },
     {
         "email": "mirkovicini1976@gmail.com",
         "password": "HJ91daza!!",
-        "proxy": ""
+        "proxy": "his6vgnisa5j:apchcys5dmsf51h@65.111.3.174:3129"
     }
 ]
 
